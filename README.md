@@ -27,7 +27,7 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=torong2&show_icons=true&include_all_commits=true&count_private=true&show=reviews,prs_merged&theme=tokyonight&hide_border=true"/>
 <img height="170" src="https://streak-stats.demolab.com?user=torong2&theme=tokyonight&hide_border=true"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=torong2&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://raw.githubusercontent.com/torong2/torong2/main/profile-summary-card-output/tokyonight/0-profile-details.svg"/>
 
 <img width="100%" src="https://raw.githubusercontent.com/torong2/torong2/output/github-snake-dark.svg"/>
 

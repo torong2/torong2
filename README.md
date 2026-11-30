@@ -32,23 +32,3 @@
 <img width="100%" src="https://raw.githubusercontent.com/torong2/torong2/output/github-snake-dark.svg"/>
 
 </div>
-
-<br/>
-
-## 🛠 Project
-
-### 📍 [찜콩 (Pickong)](https://github.com/likelion-backendschool-9th/pickong) — 위치 기반 SNS
-> 발견 → 저장 → 계획 → 방문 → 공유
-
-| | |
-| --- | --- |
-| 기간 | 2026.01 ~ 진행 중 |
-| 역할 | 피드 · 사진 업로드 · 회원 차단 백엔드 + 프론트 연동 |
-| 기술 | Java 21 · Spring Boot · PostgreSQL · Next.js · Cloudflare R2 |
-| 구조 | 헥사고날 아키텍처 (도메인 · 애플리케이션 · 어댑터) |
-
-- **피드:** 공개 범위(전체 · 팔로워 · 나만 보기)에 따른 조회 규칙, 무한 스크롤, 피드 지도
-- **사진 업로드:** R2 Presigned URL로 서버를 거치지 않고 업로드, 브라우저에서 압축 · EXIF(위치 정보) 제거
-- **보안:** 남의 사진을 섞어 보내도 존재 여부가 드러나지 않도록 검증 순서 설계
-- **협업:** PR 41개 · 코드 리뷰 27건
-

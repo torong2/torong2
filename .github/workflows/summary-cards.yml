@@ -13,6 +13,8 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
+      # 카드를 만든 뒤 이 저장소에 커밋해야 해서 먼저 내려받음
+      - uses: actions/checkout@v4
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

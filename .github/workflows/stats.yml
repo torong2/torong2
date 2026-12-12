@@ -1,0 +1,32 @@
+# 커밋, PR, 리뷰 수를 매일 집계해 README의 GitHub Activity 표를 갱신함
+name: 활동 수치 갱신
+
+on:
+  schedule:
+    - cron: "0 15 * * *" # 매일 한국 시간 0시
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 수치 집계
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python scripts/update_stats.py
+      # 수치가 바뀐 날만 커밋함
+      - name: 커밋
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -am "docs: GitHub 활동 수치 갱신"
+          git push

@@ -49,6 +49,7 @@ Java, Spring Boot 백엔드와 Next.js 프론트엔드를 함께 개발합니다
       <code>Spring Boot</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Docker</code> <code>Nginx</code>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/torong2/3team_ncafe"><img src="https://github.com/torong2/3team_ncafe/raw/develop/docs/readme/musicbox.gif" width="100%" alt="삼다방 뮤직박스" /></a>
       <h3><a href="https://github.com/torong2/3team_ncafe">삼다방</a></h3>
       메뉴를 주문하고 신청곡을 보내면 매장 모든 화면에서 같은 곡이 흐르는 레트로 다방<br/><br/>
       <b>7인 팀</b><br/>

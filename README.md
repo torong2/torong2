@@ -12,7 +12,7 @@ Java, Spring Boot 백엔드와 Next.js 프론트엔드를 함께 개발합니다
 
 ## About
 
-- **해외 플랫폼 운영 6년.** 15명 규모 운영팀을 맡아 하루 약 100건의 고객 문의를 유형별로 분류하고, 개발팀으로 넘어가던 문의를 하루 40건 이상에서 10~15건으로 줄였습니다.
+- **해외 플랫폼 운영 6년.** 고객 문의를 분석해 반복되는 문제를 정리하고, 운영 정책과 수익 모델, 정산 체계를 만들며 서비스를 운영했습니다.
 - **운영에서 개발로.** 같은 오류가 반복될 때 전달에서 그치지 않고 원인을 찾아 고치고 싶어 개발을 시작했습니다. 지금은 화면, API, 데이터베이스, 서버 배포까지 직접 만듭니다.
 - **AI와 함께, 검증은 직접.** Claude Code에 규칙 문서와 리뷰 기준을 주고 개발하며, AI가 만든 코드도 같은 기준으로 읽고 테스트해서 판단합니다.
 
@@ -31,7 +31,7 @@ Java, Spring Boot 백엔드와 Next.js 프론트엔드를 함께 개발합니다
       <code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Cloudflare R2</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/torong2/pickong"><img src="https://github.com/torong2/pickong/raw/dev/docs/readme/feed.gif" width="45%" alt="찜콩 피드" /> <img src="https://github.com/torong2/pickong/raw/dev/docs/readme/map.gif" width="45%" alt="찜콩 지도" /></a>
+      <a href="https://github.com/torong2/pickong"><img src="https://github.com/torong2/pickong/raw/dev/docs/readme/showcase.gif" width="100%" alt="찜콩 피드, 지도, 링크 가져오기" /></a>
       <h3><a href="https://github.com/torong2/pickong">찜콩</a></h3>
       장소를 발견하고 지도에 저장해 방문 일정까지 잇는 위치 기반 소셜 지도<br/><br/>
       <b>4인 팀, PR 103건, 팀원 PR 리뷰 80건</b><br/>

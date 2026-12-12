@@ -76,10 +76,10 @@ Java, Spring Boot 백엔드와 Next.js 프론트엔드를 함께 개발합니다
 
 <!-- STATS:START -->
 <table align="center"><tr>
-<td align="center"><b>2,666</b><br/><sub>커밋</sub></td>
-<td align="center"><b>379</b><br/><sub>올린 PR</sub></td>
-<td align="center"><b>352</b><br/><sub>병합된 PR</sub></td>
-<td align="center"><b>93</b><br/><sub>리뷰한 PR</sub></td>
+<td align="center"><b>2,667</b><br/><sub>커밋</sub></td>
+<td align="center"><b>370</b><br/><sub>올린 PR</sub></td>
+<td align="center"><b>343</b><br/><sub>병합된 PR</sub></td>
+<td align="center"><b>92</b><br/><sub>리뷰한 PR</sub></td>
 <td align="center"><b>92</b><br/><sub>이슈</sub></td>
 </tr></table>
 

@@ -77,13 +77,13 @@ Java, Spring Boot 백엔드와 Next.js 프론트엔드를 함께 개발합니다
 <!-- STATS:START -->
 <table align="center"><tr>
 <td align="center"><b>2,671</b><br/><sub>커밋</sub></td>
-<td align="center"><b>372</b><br/><sub>올린 PR</sub></td>
+<td align="center"><b>374</b><br/><sub>올린 PR</sub></td>
 <td align="center"><b>345</b><br/><sub>병합된 PR</sub></td>
 <td align="center"><b>95</b><br/><sub>리뷰한 PR</sub></td>
-<td align="center"><b>94</b><br/><sub>이슈</sub></td>
+<td align="center"><b>96</b><br/><sub>이슈</sub></td>
 </tr></table>
 
-<p align="center"><sub>2026-12-25 기준, 공개 저장소 활동을 매일 자동으로 집계함</sub></p>
+<p align="center"><sub>2026-12-27 기준, 공개 저장소 활동을 매일 자동으로 집계함</sub></p>
 <!-- STATS:END -->
 
 ## Tech Stack
